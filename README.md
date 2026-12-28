@@ -7,7 +7,7 @@ Gestão de Academia — alunos, planos, treinos e pagamentos.
 - **Frontend:** React 18 + CSS próprio
 - **Backend:** Node.js + Express + MongoDB (Mongoose)
 - **API:** RESTful com JWT
-- **Testes:** Jest + Supertest
+- **Testes:** Jest
 
 ## Estrutura do Projeto
 ```
