@@ -1,7 +1,7 @@
 {
   "name": "projeto-17-academia-backend",
   "version": "1.0.0",
-  "description": "Academia — alunos, planos e cálculo de taxa.",
+  "description": "Academia — API Express para alunos, planos, treinos e pagamentos.",
   "main": "server.js",
   "scripts": {
     "start": "node server.js",
